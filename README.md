@@ -1,35 +1,23 @@
-<h2> Hey there! I'm Mario Bischoff. 🧛‍♂️
-<h3> 😃💻 About Me </h3>
+## Oi, sou o Mario Bischoff 👋
 
-- 💼 &nbsp; I’m currently working at Brazilian Air Force.
-- 🎓 &nbsp; Computer Scientist 
-- 🔭 &nbsp; Studying the financial market and applying programming for business solutions.
-- 📈 &nbsp; I like to study IoT and music.
-- 🏃‍♂️ &nbsp; Training to run a marathon.
+[Read in English](https://github.com/mariobischoff/mariobischoff/blob/main/README.en.md)
 
-<h3>🛠 Tech Stack</h3>
+Sou cientista da computação e trabalho na Força Aérea Brasileira. Nas horas livres, divido meu tempo entre código, impressão 3D e corrida.
 
-- 💻 &nbsp;  Golang | Python | NodeJS
-- 🌐 &nbsp; Flutter | PostgreSQL | React | HTML | CSS | TypeScript
-- 🛢 &nbsp; mongoDB | PostgreSQL | MySQL
-- 🔧 &nbsp; Visual Studio code | Jupyter Notebook | Git | ArduinoIDE
-- 🖥 &nbsp; figma for everything xD
+### [Inkubo Turn](https://github.com/mariobischoff/inkubo-turn-app) · Fotografia de produtos em 360°
 
-<br>
+Como fotografar uma peça de todos os lados sem precisar girá-la à mão? Fiz um app em Flutter que controla uma base giratória por Wi-Fi e usa a câmera do próprio celular.
 
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=mariobischoff&include_all_commits=true&count_private=true&show_icons=true&line_height=20&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&bg_color=0,000000,130F40" alt="devSouvik's Github Stats">
+[![Diagrama do Inkubo Turn. O app envia o comando de giro ao ESP8266 e consulta o estado do motor antes de tirar cada foto.](./inkubo-turn.svg)](https://github.com/mariobischoff/inkubo-turn-app)
 
-</br>
+Para evitar fotos tremidas, o app espera a base parar e aguarda mais **meio segundo** antes de disparar a câmera. Depois de 24, 36 ou 48 fotos, o próprio celular monta o vídeo em MP4.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mariobischoff&layout=compact&text_color=daf7dc&bg_color=151515)](https://github.com/mariobischoff/github-readme-stats)
+[Sequência de captura](https://github.com/mariobischoff/inkubo-turn-app/blob/main/lib/main.dart) · [Comunicação por Wi-Fi](https://github.com/mariobischoff/inkubo-turn-app/blob/main/lib/api_service.dart) · [Firmware](https://github.com/mariobischoff/inkubo-turn-app/blob/main/firmware/inkubo_turn.ino)
 
+### Outros projetos
 
-<h3> 🤝🏻 Connect with Me </h3>
+- **[ClinikZap](https://github.com/mariobischoff/clinikzap)** · O paciente escolhe um horário por um link recebido no WhatsApp. O sistema confirma a consulta e envia um lembrete no horário definido pela clínica. `Next.js` `PostgreSQL`
+- **[Vital Streak](https://github.com/mariobischoff/vital-streak)** · A câmera lê o visor do aparelho de pressão. O app organiza as medições por dia e gera um relatório em PDF. `Flutter` `Supabase`
+- **[Jogo da velha](https://github.com/mariobischoff/tic-tac-toe)** · O servidor reúne dois jogadores em uma sala e mantém os tabuleiros sincronizados a cada jogada. `Vue.js` `Socket.IO`
 
-<p align="center">
-&nbsp; <a href="https://twitter.com/mario93b" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/twitter.png" width="50" /></a>
-&nbsp; <a href="https://www.linkedin.com/in/mario-bischoff-61788618b/" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/linkedin.png" width="50" /></a>
-&nbsp; <a href="mailto:mariobischoffneto@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/gmail.png"  width="50" /></a>
-</p>
-
-⭐️ From [mariobischoff](https://github.com/mariobischoff)
+[LinkedIn](https://www.linkedin.com/in/mario-bischoff-61788618b/) · [E-mail](mailto:mariobischoffneto@gmail.com)
